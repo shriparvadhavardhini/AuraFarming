@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Shopping Cart - AURA FARMING</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="cart-page">
+    <div class="cart-header">
+        <h1>Shopping Cart</h1>
+    </div>
+    
+    <div class="cart-content">
+        <div class="cart-items"></div>
+        <div class="cart-total">Total: ₹0</div>
+        <button class="checkout-btn" onclick="proceedToCheckout()">Proceed to Checkout</button>
+        <a href="index.html" class="back-to-shopping">Continue Shopping</a>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        loadCart();
+    });
+</script>
+
+</body>
+
+</html>
